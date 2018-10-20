@@ -14,40 +14,40 @@ Please send comments and inquiries to arkadiyg@usc.edu
 optional arguments:
   -h, --help            show this help message and exit
 
-  -DB DB                HMM database; directory titled 'HMM-lib', can be found in
+  -DB                   HMM database; directory titled 'HMM-lib', can be found in
                         the FerrJinn-master folder
 
-  -bin_dir BIN_DIR      directory of bins
+  -bin_dir.             directory of bins
 
-  -bin_ext BIN_EXT      extension for bins (do not include the period)
+  -bin_ext              extension for bins (do not include the period)
 
-  -contigs_source CONTIGS_SOURCE
+  -contigs_source
                         are the provided contigs from a single organism
                         (single)or metagenomic/metatranscriptomic assemblies
                         (meta)? (default=single)
 
-  -bit BIT              tsv file with bitscore cut-offs for all HMMs
+  -bit                  tsv file with bitscore cut-offs for all HMMs
 
-  -d D                  maximium distance between genes to be considered in a
+  -d                    maximium distance between genes to be considered in a
                         genomic 'cluster'.This number should be an integer and
                         should reflect the maximum number of genes in between
                         putative iron-related genes identified by the HMM
                         database (default=10)
 
-  -pfam PFAM            location of Pfam HMM (optional, if you want the
+  -pfam                 location of Pfam HMM (optional, if you want the
                         identified candidateiron genes to be compared against
                         Pfam)
 
-  -nr NR                path to NCBI's nr database (optional, if you want the
+  -nr                   path to NCBI's nr database (optional, if you want the
                         identified candidate iron genes compared against NCBI)
 
-  -out OUT              name of output file; please provide full path
+  -out                  name of output file; please provide full path
                         (default=fegenie_out)
 
-  -inflation INFLATION  inflation factor for final gene category counts
+  -inflation            inflation factor for final gene category counts
                         (default=1000)
 
-  -t T                  number of threads to use for DIAMOND BLAST and
+  -t                    number of threads to use for DIAMOND BLAST and
                         HMMSEARCH (default=1, max=16)
 
 
