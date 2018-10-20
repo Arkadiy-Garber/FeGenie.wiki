@@ -1,3 +1,44 @@
+usage: FeGenie.py [-h] [-DB DB] [-bin_dir BIN_DIR] [-bin_ext BIN_EXT]
+                  [-contigs_source CONTIGS_SOURCE] [-bit BIT] [-d D]
+                  [-pfam PFAM] [-nr NR] [-out OUT] [-inflation INFLATION]
+                  [-t T]
+
+*******************************************************
+
+Developed by Arkadiy Garber and Nancy Merino;
+University of Southern California, Earth Sciences
+Please send comments and inquiries to arkadiyg@usc.edu
+
+*******************************************************
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -DB DB                HMM database; directory titled 'DB', can be found in
+                        the FerrJinn-master folder
+  -bin_dir BIN_DIR      directory of bins
+  -bin_ext BIN_EXT      extension for bins (do not include the period)
+  -contigs_source CONTIGS_SOURCE
+                        are the provided contigs from a single organism
+                        (single)or metagenomic/metatranscriptomic assemblies
+                        (meta)? (default=single)
+  -bit BIT              tsv file with bitscore cut-offs for all HMMs
+  -d D                  maximium distance between genes to be considered in a
+                        genomic 'cluster'.This number should be an integer and
+                        should reflect the maximum number of genes in between
+                        putative iron-related genes identified by the HMM
+                        database (default=10)
+  -pfam PFAM            location of Pfam HMM (optional, if you want the
+                        identified candidateiron genes to be compared against
+                        Pfam)
+  -nr NR                path to NCBI's nr database (optional, if you want the
+                        identified candidate iron genes compared against NCBI)
+  -out OUT              name of output file; please provide full path
+                        (default=fegenie_out)
+  -inflation INFLATION  inflation factor for final gene category counts
+                        (default=1000)
+  -t T                  number of threads to use for DIAMOND BLAST and
+                        HMMSEARCH (default=1, max=16)
+
 The input to this program is simply a folder of FASTA files. The FASTA files should contain contigs from a single genome or a metagenomic assembly. There are two other inputs to this program, which are provided here. These inputs are 1) The pHMM library and 2) a text file containing calibrated bitscore cutoffs for each HMM. The workflow of this program is described in the PDF titled "workflow". it is pfarily straightforward, but if you, the user, have any questions, feel free to shoot me an email (arkadiyg@usc.edu).
 
 ## Sample command:
