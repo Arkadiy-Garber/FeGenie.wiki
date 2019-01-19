@@ -23,11 +23,13 @@ Expand the HMM library directory:
 
 `gzip -d HMM-lib.tar.gz`
 `tar xf HMM-lib.tar`
+`rm HMM-lib.tar`
 
 Expand the test dataset (optional):
 
 `gzip -d test_dataset.tar.gz`
 `tar xf test_dataset.tar`
+`rm test_dataset.tar`
 
 ### Dependencies
 * Python (version 3.6 or higher)
