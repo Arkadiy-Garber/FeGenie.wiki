@@ -8,11 +8,15 @@
 
 `source activate fegenie`
 
+Test run:
+
+`./test_run_conda.sh`
 
 
 ## Regular Installation
 
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
+
 `cd FeGenie`
 
 Put the FeGenie master directory into your path:
@@ -43,6 +47,9 @@ Expand the test dataset (optional):
 * Prodigal (version 2.6.3)
 * R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
 
+Test run:
+
+`./test_run_regular.sh`
 
 
 ## Obtaining NCBI's nr database for cross-validation
