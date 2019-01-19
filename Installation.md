@@ -2,7 +2,7 @@ This program can be installed simply by cloning the master git directory, and th
 
 ## Quick Installation using Conda
 
-Download FeGenie and enter it directory:
+Download FeGenie and enter it's directory:
 
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
 
