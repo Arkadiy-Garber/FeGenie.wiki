@@ -30,7 +30,7 @@ Test run:
 * R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
 
 
-Download FeGenie and enter it directory:
+Download FeGenie and enter its directory:
 
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
 
