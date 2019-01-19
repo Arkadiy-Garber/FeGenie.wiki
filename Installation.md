@@ -15,9 +15,19 @@
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
 `cd FeGenie`
 
-Put the FeGenie master directory into your path
+Put the FeGenie master directory into your path:
 
 `export PATH=$PATH:$(pwd)`
+
+Expand the HMM library directory:
+
+`gzip -d HMM-lib.tar.gz`
+`tar xf HMM-lib.tar`
+
+Expand the test dataset (optional):
+
+`gzip -d test_dataset.tar.gz`
+`tar xf test_dataset.tar`
 
 ### Dependencies
 * Python (version 3.6 or higher)
