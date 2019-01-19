@@ -1,8 +1,12 @@
 ## Quick Installation with Conda
 
+Download FeGenie and enter it directory:
+
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
 
 `cd FeGenie`
+
+Run the setupsh script and activate the FeGenie-conda environment:
 
 `./setup.sh`
 
@@ -14,6 +18,17 @@ Test run:
 
 
 ## Regular Installation
+
+### Dependencies
+* Python (version 3.6 or higher)
+* Diamond (version 0.9.22.123) (only necessary if you are doing the cross-validation against a reference database)
+* BLAST (version 2.7.1+)
+* HMMER (version 3.2.1)
+* Prodigal (version 2.6.3)
+* R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
+
+
+Download FeGenie and enter it directory:
 
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
 
@@ -39,20 +54,13 @@ Expand the test dataset (optional):
 
 `rm test_dataset.tar`
 
-### Dependencies
-* Python (version 3.6 or higher)
-* Diamond (version 0.9.22.123) (only necessary if you are doing the cross-validation against a reference database)
-* BLAST (version 2.7.1+)
-* HMMER (version 3.2.1)
-* Prodigal (version 2.6.3)
-* R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
 
 Test run:
 
 `./test_run_regular.sh`
 
 
-## Obtaining NCBI's nr database for cross-validation
+## Obtaining NCBI's nr database for cross-validation (optional)
 
 Part of this program includes an optional cross-validation of the identified putative iron genes against a protein database of your choice. We recommend validating against NCBI's nr database, as that is one of, if not the, largest sequence repository; it, thus, offers the highest chance of providing a homolog. This option is exercized by simply providing the script with the lcation of a protein database, which should be one fasta. The latest release of the nr database can be downloaded by running:
 
