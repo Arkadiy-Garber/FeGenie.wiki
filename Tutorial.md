@@ -1,7 +1,3 @@
-usage: FeGenie.py [-h] [-DB DB] [-bin_dir BIN_DIR] [-bin_ext BIN_EXT]
-                  [-contigs_source CONTIGS_SOURCE] [-bit BIT] [-d D]
-                  [-pfam PFAM] [-nr NR] [-out OUT] [-inflation INFLATION]
-                  [-t T]
 
 *******************************************************
 
@@ -10,23 +6,21 @@ University of Southern California, Earth Sciences
 Please send comments and inquiries to arkadiyg@usc.edu
 
 *******************************************************
-
-optional arguments:
+## Mandatory Arguments:
   **-h**, **--help**            show this help message and exit
 
   **-DB**                   HMM database; directory titled 'HMM-lib', can be found in
                         the FerrJinn-master folder
 
-  **-bin_dir**.             directory of bins
+  **-bin_dir**.             directory of genomes or metagenome assemblies
 
-  **-bin_ext**              extension for bins (do not include the period)
+  **-bin_ext**              file extension for FASTA files in the input directory (do not include the period)
 
+## Optional Arguments:
   **-contigs_source**
                         are the provided contigs from a single organism
                         (single)or metagenomic/metatranscriptomic assemblies
                         (meta)? (default=single)
-
-  **-bit**                 tsv file with bitscore cut-offs for all HMMs
 
   **-d**                    maximium distance between genes to be considered in a
                         genomic 'cluster'.This number should be an integer and
@@ -34,15 +28,9 @@ optional arguments:
                         putative iron-related genes identified by the HMM
                         database (default=10)
 
-  **-pfam**                 location of Pfam HMM (optional, if you want the
-                        identified candidateiron genes to be compared against
-                        Pfam)
+  **-ref**                   path to a reference protein database (in FASTA format)
 
-  **-nr**                   path to NCBI's nr database (optional, if you want the
-                        identified candidate iron genes compared against NCBI)
-
-  **-out**                  name of output file; please provide full path
-                        (default=fegenie_out)
+  **-out**                  name of output file, default=fegenie_out)
 
   **-inflation**            inflation factor for final gene category counts
                         (default=1000)
