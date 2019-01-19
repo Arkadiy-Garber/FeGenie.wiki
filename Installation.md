@@ -9,6 +9,7 @@
 `source activate fegenie`
 
 
+
 ## Regular Installation
 
 `git clone https://github.com/Arkadiy-Garber/FeGenie.git`
@@ -25,6 +26,7 @@ Put the FeGenie master directory into your path
 * HMMER (version 3.2.1)
 * Prodigal (version 2.6.3)
 * R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
+
 
 
 ## Obtaining NCBI's nr database for cross-validation
