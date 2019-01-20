@@ -18,6 +18,10 @@ Test run:
 
 `./test_run_conda.sh`
 
+View options:
+
+`FeGenie.py -h`
+
 
 ## Regular Installation
 
@@ -60,6 +64,10 @@ Expand the test dataset (optional):
 Test run:
 
 `./test_run_regular.sh`
+
+View options:
+
+`FeGenie.py -h`
 
 
 ## Obtaining NCBI's nr database for cross-validation (optional)
