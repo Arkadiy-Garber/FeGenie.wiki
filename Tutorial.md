@@ -42,9 +42,9 @@ Please send comments and inquiries to arkadiyg@usc.edu
 ## Input
 The input to this program is simply a folder of FASTA files. The FASTA files should contain contigs from a single genome or a metagenomic assembly. There are two other inputs to this program, which are provided here. These inputs are 1) The pHMM library and 2) a text file containing calibrated bitscore cutoffs for each HMM. The workflow of this program is described in the PDF titled "workflow". it is pfarily straightforward, but if you, the user, have any questions, feel free to shoot me an email (arkadiyg@usc.edu).
 
-## Sample command:
+## Sample command (simplest form):
 
-    python3 FeGenie.v.5.py -DB HMM-lib/ -bin_dir your/genomes/or/assemblies/ -bin_ext fa -contigs_source single -bit HMM-bitcutoffs.txt -d 10 -out fegenie-out -inflation 100 -t 4
+    FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext fa -out fegenie_output
 
 * The **'-d'** option controls the distance between genes that will is allowable for cluster-identication. In the sample command above, that paramters is set to 10, meaning that if two genes have less than 10 genes between them, they will be considered as part of a potential cluster.
 
