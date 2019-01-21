@@ -31,7 +31,8 @@ View options:
 * BLAST (version 2.7.1+)
 * HMMER (version 3.2.1)
 * Prodigal (version 2.6.3)
-* R (version 3.5.1) (required packages: ggplot2, ggdendro, reshape2, grid, argparse, ggpubr, tidyverse)
+* R (version 3.5.1)
+* Rscript
 
 
 Download FeGenie and enter its directory:
