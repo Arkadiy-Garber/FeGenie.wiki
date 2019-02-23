@@ -59,6 +59,20 @@ View options:
 `FeGenie.py -h`
 
 
+## Installing R packages using Rscript
+Copy and paste the following commands into your terminal window (these commands may require super user permissions to run some of these commands, so if you are running FeGenie off a server where you do not have such permissions,
+Fegenie may not be able to generate R plot automatically for you)
+
+`Rscript -e 'install.packages(\"ggplot2\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"reshape\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"reshape2\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"tidyverse\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"argparse\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"ggdendro\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"ggpubr\", repos = \"http://cran.us.r-project.org\")\'`
+`Rscript -e 'install.packages(\"grid\", repos = \"http://cran.us.r-project.org\")\'`
+
+
 ## Obtaining NCBI's nr database for cross-validation (optional)
 
 Part of this program includes an optional cross-validation of the identified putative iron genes against a protein database of your choice. We recommend validating against NCBI's nr database, as that is one of, if not the, largest sequence repository; it, thus, offers the highest chance of providing a homolog. This option is exercized by simply providing the script with the lcation of a protein database, which should be one fasta. The latest release of the nr database can be downloaded by running:
