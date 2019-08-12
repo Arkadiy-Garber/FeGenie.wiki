@@ -1,0 +1,1 @@
+FeGenie categorizes the Fe(III)-citrate transport operon (fecABCDE) within “siderophore uptake” due to the grouping of FecA with the Pfam protein family PF00593 (TonB_dep_Rec).
