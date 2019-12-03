@@ -66,3 +66,24 @@ Be sure to run FeGenie.py as: `./FeGenie` if is not in your PATH
 * The **'bin_ext'** parameter allows you to specify which files in a directory to analyze. This is useful in case you have files in your input directory that are not FASTA files. Even if you have only FASTA files in the directory though, you should still provide this paramter with the extension for your genomes or assmblies. Do not include the period in this case; so if your files are, for example, genomeA.faa, genomeB.faa, etc., the paramter should look like this: "-bin_ext faa"
 
 * The **'-t'** option allows you to set how many threads are to be used for the hmmsearch and blastp commands that are used in the script.
+
+## Output
+The output of this program features three files:
+1. FeGenie-geneSummary.csv
+2. FeGenie-geneSummary-clusters.csv
+3. FeGenie-heatmap.csv
+
+The '**geneSummary**' files are essentially the same, except that the '**geneSummary-clusters**' files features a row of '#' symbols in between each identified gene or gene neighborhood. This is done to make it easier to visually inspect the output.
+
+The "geneSummary" output files should have 9 columns. The columns represent the following values:
+
+1. Iron-gene category
+2. Input file-name
+3. Predicted identifier for open-reading frame (ORF)
+4. Matching HMM family
+5. Bit score for HMM match
+6. Trusted bit score cut-off for HMM family
+7. Unique gene neighborhood identifier (arbitrary number, intended to be used if parsing the output file)
+8. Number of predicted heme-binding motifs in the identified gene.
+9. Amino acid sequence
+
