@@ -79,6 +79,7 @@ Fegenie may not be able to generate R plot automatically for you)
 
 `Rscript -e 'install.packages(\"grid\", repos = \"http://cran.us.r-project.org\")\'`
 
+`Rscript -e 'install.packages(\"pvclust\", repos = \"http://cran.us.r-project.org\")\'`
 
 ## Obtaining NCBI's nr database for cross-validation (optional)
 
