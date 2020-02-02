@@ -1,8 +1,6 @@
 
 *******************************************************
 
-Developed by Arkadiy I. Garber, Kenneth H. Nealson, and Nancy Merino;
-University of Southern California, Earth Sciences
 Please send comments and inquiries to arkadiyg@usc.edu
 
 *******************************************************
