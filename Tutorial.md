@@ -1,7 +1,7 @@
 
 *******************************************************
 
-Please send comments and inquiries to arkadiyg@usc.edu
+Please send comments and inquiries to rkdgarber@gmail.com
 
 *******************************************************
 ## Mandatory Arguments:
