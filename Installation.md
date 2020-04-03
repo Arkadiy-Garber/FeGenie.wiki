@@ -1,4 +1,4 @@
-This program can be installed simply by cloning the master git directory, and then running `./setup'sh`. Alternatively, if Conda is not installed on your system, you can go with the manual installation, which is only a few extra commands on the part of the user. However, **if you go with the manual installation, you must provide and extra argument `-hmm_lib` when running FeGenie**; `-hmm_lib` tells FeGenie the location of the HMM library that FeGenie uses to search through your datasets. With the simple Conda-invoking installation, there are only three required arguments: your directory of genomes or assemblies, file extension of relevant files within that directory, and the name of the output directory that will be created to store the output files.
+This program can be installed simply by cloning the master git directory, and then running `./setup.sh`. Alternatively, if Conda is not installed on your system, you can go with the manual installation, which is only a few extra commands on the part of the user. However, if you got with the setup_noconda.sh script, please make sure to have all the dependencies installed prior to running the program.
 
 ## Quick Installation using Conda
 
@@ -8,7 +8,7 @@ Download FeGenie and enter it's directory:
 
 `cd FeGenie`
 
-Run the setupsh script and activate the FeGenie-conda environment:
+Run the setup.sh script and activate the FeGenie-conda environment:
 
 `./setup.sh`
 
