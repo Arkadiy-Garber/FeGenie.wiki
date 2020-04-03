@@ -16,7 +16,7 @@ Run the setupsh script and activate the FeGenie-conda environment:
 
 Test run:
 
-`./test_run_conda.sh`
+`./test_run.sh`
 
 View options:
 
@@ -52,7 +52,7 @@ Run the easy-start setup script:
 
 Test run:
 
-`./test_run_regular.sh`
+`./test_run.sh`
 
 View options:
 
