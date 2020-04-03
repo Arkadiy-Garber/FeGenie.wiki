@@ -7,9 +7,6 @@ Please send comments and inquiries to rkdgarber@gmail.com
 ## Mandatory Arguments:
   **-h**, **--help**            show this help message and exit
 
-  **-DB**                   HMM database; directory titled 'HMM-lib', can be found in
-                        the FerrJinn-master folder
-
   **-bin_dir**.             directory of genomes or metagenome assemblies
 
   **-bin_ext**              file extension for FASTA files in the input directory (do not include the period)
