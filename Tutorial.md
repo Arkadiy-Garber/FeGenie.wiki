@@ -33,6 +33,12 @@ Please send comments and inquiries to rkdgarber@gmail.com
   **-t**                    number of threads to use for DIAMOND BLAST and
                         HMMSEARCH (default=1, max=16)
 
+  **-bam**                    a tab-delimited file with two columns: first 
+                         column has the genome or metagenome file names; second column has the corresponding BAM file
+
+  **-bams**                    number of threads to use for DIAMOND BLAST and
+                        HMMSEARCH (default=1, max=16)
+
 
 ## Input
 The input to this program is simply a folder of FASTA files. The FASTA files should contain contigs from a single genome or a metagenomic assembly. There are two other inputs to this program, which are provided here. These inputs are 1) The pHMM library and 2) a text file containing calibrated bitscore cutoffs for each HMM. The workflow of this program is described in the PDF titled "workflow". it is pfarily straightforward, but if you, the user, have any questions, feel free to shoot me an email (arkadiyg@usc.edu).
