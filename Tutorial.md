@@ -33,12 +33,11 @@ Please send comments and inquiries to rkdgarber@gmail.com
   **-t**                    number of threads to use for DIAMOND BLAST and
                         HMMSEARCH (default=1, max=16)
 
-  **-bam**                    a tab-delimited file with two columns: first 
-                         column has the genome or metagenome file names; second column has the corresponding BAM file
+  **-bams**                    a tab-delimited file with two columns: first 
+                         column has the genome or metagenome file names; second column has the corresponding BAM file (provide full path to the BAM file). Use this option if you have genomes that each have different BAM files associated with them. If you have a set of bins from a single metagenome sample and, thus, have only one BAM file, then use the '-bam' option. BAM files are only required if you would like to create a heatmap that summarizes the abundance of a certain gene that is based on read coverage, rather than gene counts. See master repository for sample file to provide to the '-bams' argument
 
-  **-bams**                    number of threads to use for DIAMOND BLAST and
-                        HMMSEARCH (default=1, max=16)
-
+  **-bam**                    BAM file. This option is only required if you would like to create a heatmap that summarizes the abundance of a certain gene that is based on read coverage, rather than gene counts. If you have more than one BAM file corresponding to different genomes that you are providing, please use the '-bams' argument to provide a tab-delimited file that denotes which BAM file (or files) belongs with which genome.
+                    
 
 ## Input
 The input to this program is simply a folder of FASTA files. The FASTA files should contain contigs from a single genome or a metagenomic assembly. There are two other inputs to this program, which are provided here. These inputs are 1) The pHMM library and 2) a text file containing calibrated bitscore cutoffs for each HMM. The workflow of this program is described in the PDF titled "workflow". it is pfarily straightforward, but if you, the user, have any questions, feel free to shoot me an email (arkadiyg@usc.edu).
