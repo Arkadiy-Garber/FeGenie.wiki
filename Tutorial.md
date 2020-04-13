@@ -12,10 +12,6 @@ Please send comments and inquiries to rkdgarber@gmail.com
   **-bin_ext**              file extension for FASTA files in the input directory (do not include the period)
 
 ## Optional Arguments:
-  **-contigs_source**
-                        are the provided contigs from a single organism
-                        (single)or metagenomic/metatranscriptomic assemblies
-                        (meta)? (default=single)
 
   **-d**                    maximium distance between genes to be considered in a
                         genomic 'cluster'.This number should be an integer and
@@ -46,12 +42,18 @@ The input to this program is simply a folder of FASTA files. The FASTA files sho
 
     FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext fa -out fegenie_output
 
+## Sample command (if providing gene-calls):
+
+    FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext faa -out fegenie_output --orfs
+
+## Sample command (if providing gbk files):
+
+    FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext gbk -out fegenie_output --gbk
 
 ## Sample command (with more parameters specified):
 
-    FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext fa -out fegenie_output -ref path/to/protein/database/RefSeqDB.faa -t 16 -inflation 100 -d 5 -contigs_source meta
+    FeGenie.py -bin_dir path/to/your/genomes/directory/ -bin_ext fa -out fegenie_output -ref path/to/protein/database/RefSeqDB.faa -t 16 -inflation 100 -d 5 --meta
 
-Be sure to run FeGenie.py as: `./FeGenie` if is not in your PATH
 
 **Note**: In the above command, we specified that we are analyzing metagenome assemblies, rather than single genomes or bins. We also constrained gene operon sizes by stating that no more than 5 genes may be in between two iron-genes to be put into a gene "cluster". The -inflation' argument was give so that in the heatmap, each iron category will be displayed as a "percentage of genome". Finally, we specified a path to a reference protein database for cross-validation of putative iron genes.
 
